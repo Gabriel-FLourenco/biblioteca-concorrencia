@@ -1,0 +1,14 @@
+# build
+target/
+out/
+*.class
+# dados gerados (reproduziveis com o comando etapa1)
+dados/
+# saidas brutas na raiz (guarde as finais em resultados/)
+/etapa*.txt
+# IDE / sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
